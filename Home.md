@@ -2,13 +2,9 @@ Welcome to the FamilyFriendly wiki!
 
 TODO
 
-- Only allow NPC pickup if not in combat
-- Print a message when an NPC is picked up
+- remove "wheel of pain" journey step
+- remove human flesh etc from loot tables
 - see if we can add cages and jailers to Camps
-- in SpawnTable, what is NPCBehaviourParameters
-- actor components should be added via ModController
-- rename data tables/ACs to give them unique prefix
-- (make thrall items heavier - seems to be impossible)
 - DataCmd to toggle "NPC pickup" and "disappearing corpses"
   - make blueprint of DataCommand class
     - override DoCommand function, this will create event in Event Graph, this event is called when the command is entered
