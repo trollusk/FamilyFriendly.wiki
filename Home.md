@@ -15,20 +15,19 @@ STEALTH
 
 Buff: hidden
 - upon crouching, if not carrying torch and not currently targeted, apply buff
-- periodically check, and dispel buff if:
+- on tick, dispel buff if:
   - carrying light source
   - in combat
-  - enemy PC is close
+  - enemy PC/NPC is close
 - dispel if
   - un-crouch
   - take damage
 
 effects of buff
-- translucent material
-- npcs' detection radius is greatly reduced (esp if in grass)
-  - amount depends on equip weight, armour weight, agility, darkness
+[X] translucent material
+[ ] npcs' detection radius is greatly reduced (esp if in grass)
+    - amount depends on equip weight, armour weight, agility, darkness
 
 attack while undetected: 3x damage and dispel buff
 
 
-- Invisible while crouched in foliage, if not in combat
